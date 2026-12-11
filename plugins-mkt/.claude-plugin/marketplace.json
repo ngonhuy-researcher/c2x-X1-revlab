@@ -1,0 +1,12 @@
+{
+  "name": "c2x-x1-mkt",
+  "owner": {
+    "name": "x"
+  },
+  "plugins": [
+    {
+      "name": "c2x-x1-plug",
+      "source": "./plug"
+    }
+  ]
+}
